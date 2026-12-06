@@ -398,3 +398,22 @@ button .svgi{width:1.1em;height:1.1em}
 .dock .fab{transform:none!important;width:46px;height:46px;margin:0 6px;border:0;align-self:center;box-shadow:0 4px 14px -4px rgba(var(--rgb),.6)}
 .dock .fab:active{transform:scale(.92)!important}
 .dock .fab svg{width:22px;height:22px}
+
+/* ===== BATAMN 6.0 visual refresh ===== */
+:root{--bg:#080711;--card:rgba(19,17,31,.76);--dock:rgba(15,13,25,.9);--line:rgba(185,164,255,.14);--lr:167,139,250;--ac:#b69aff;--ac1:#8057df;--ac2:#5532a8;--ac3:#e1d6ff;--rgb:167,139,250;--rgb2:112,75,194;--tx:#f0edfa;--mu:#9992ad}
+html[data-skin="cyan"]{--bg:#071015;--card:rgba(12,25,33,.78);--dock:rgba(8,20,27,.92);--line:rgba(91,208,224,.16);--lr:72,196,214;--ac:#66d4e2;--ac1:#238da6;--ac2:#14566e;--ac3:#d4faff;--rgb:72,196,214;--rgb2:28,118,145;--tx:#e8f8fb;--mu:#8caab1}
+body{background-image:radial-gradient(ellipse at 12% 0%,rgba(var(--rgb),.12),transparent 34%),radial-gradient(ellipse at 92% 38%,rgba(var(--rgb2),.13),transparent 38%)}
+.top{position:sticky;top:0;z-index:15;margin:0 -14px 16px;padding:12px 16px;background:rgba(8,7,17,.72);backdrop-filter:blur(22px);border-bottom:1px solid var(--line)}
+.brand svg{color:var(--ac);filter:drop-shadow(0 0 12px rgba(var(--rgb),.35))}.brand b{letter-spacing:7px}
+.top-actions{display:flex;align-items:center;gap:9px}.theme-toggle{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:99px;padding:7px 11px;background:rgba(var(--rgb),.08);color:var(--tx);font:inherit;font-size:11px;cursor:pointer;transition:.2s}.theme-toggle:hover{border-color:rgba(var(--rgb),.5);transform:translateY(-1px)}.theme-dot{width:9px;height:9px;border-radius:50%;background:var(--ac);box-shadow:0 0 12px var(--ac)}
+.card{border-color:rgba(var(--rgb),.15);box-shadow:0 18px 55px rgba(0,0,0,.32),inset 0 1px rgba(255,255,255,.025);transition:border-color .2s,transform .2s}.card:hover{border-color:rgba(var(--rgb),.27)}
+.cmd{background:linear-gradient(115deg,rgba(var(--rgb2),.22),rgba(19,17,31,.8) 58%);border-color:rgba(var(--rgb),.28)}
+.rad .r1{border-color:rgba(var(--rgb),.48)}
+.btn{background:linear-gradient(115deg,var(--ac1),var(--ac2));box-shadow:0 8px 26px rgba(var(--rgb2),.24)}
+.quick-wrap{margin:0 0 14px;padding:4px 0}.quick-head{display:flex;justify-content:space-between;align-items:end;margin:0 2px 10px}.quick-head small{font:10px var(--fm);letter-spacing:2px;color:var(--ac)}.quick-head h3{font-size:17px;margin:3px 0 0}.quick-head>span{font-size:11px;color:var(--mu)}.quick-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}.quick-card{min-width:0;display:flex;align-items:center;gap:10px;text-align:right;padding:13px 11px;border:1px solid var(--line);border-radius:15px;background:linear-gradient(145deg,rgba(var(--rgb),.095),rgba(255,255,255,.018));color:var(--tx);font:inherit;cursor:pointer;transition:transform .18s,border-color .18s,background .18s}.quick-card:hover{transform:translateY(-3px);border-color:rgba(var(--rgb),.48);background:rgba(var(--rgb),.12)}.quick-icon{width:36px;height:36px;flex:none;display:grid;place-items:center;border-radius:11px;background:rgba(var(--rgb),.13);color:var(--ac3)}.quick-icon .svgi{width:19px;height:19px}.quick-copy{min-width:0;flex:1}.quick-copy b{display:block;font-size:12px;white-space:nowrap}.quick-copy small{display:block;margin-top:4px;color:var(--mu);font-size:9px;line-height:1.5}.quick-arrow{align-self:flex-start;color:var(--ac);font-size:15px;opacity:.75}
+.sg .sc{border-color:var(--line);background:linear-gradient(145deg,rgba(var(--rgb),.09),rgba(255,255,255,.018))}
+.dock{border:1px solid rgba(var(--rgb),.18);box-shadow:0 16px 50px rgba(0,0,0,.45),0 0 30px rgba(var(--rgb),.08)}
+input,select{transition:border-color .2s,box-shadow .2s,background .2s}input:focus,select:focus{border-color:var(--ac);box-shadow:0 0 0 3px rgba(var(--rgb),.12)}
+.vw{animation:panelEnter .28s ease both}@keyframes panelEnter{from{opacity:.45;transform:translateY(5px)}to{opacity:1;transform:none}}
+@media(max-width:760px){.quick-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.quick-card{padding:11px 9px}.quick-copy small{font-size:9px}.top{margin-inline:-14px}.brand b{font-size:16px;letter-spacing:5px}.theme-toggle{padding:7px 9px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
